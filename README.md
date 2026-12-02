@@ -1,40 +1,44 @@
  <div align="center">
 
-<img src="./itachi-github.gif" width="100%" alt="Itachi Dark Red Purple Banner" />
+<img src="./itachi-github.gif" width="100%" alt="Itachi Animated Banner" />
 
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=BB86FC&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Farhanu+Qalbi+%F0%9F%91%8B;Informatics+Engineering+Student;Building+Ideas+Into+Reality;Always+Learning+Something+New" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2000&pause=700&color=BB86FC&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Farhanu+Qalbi+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!;Informatics+Engineering+Student;Turning+Ideas+Into+Reality;Code.+Learn.+Repeat.+%E2%9D%A4%EF%B8%8F" alt="Typing Animation" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=farhanqalbii&label=PROFILE+VIEWS&color=8B0000&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=farhanqalbii&label=PROFILE+VIEWS&color=8B0000&style=for-the-badge" />
+
+<img src="https://img.shields.io/github/followers/farhanqalbii?label=Followers&style=for-the-badge&color=5A189A&logo=github" />
 
 </div>
 
 ---
 
-## 🩸 About Me
+<div align="center">
+
+## 🩸 WHO AM I?
+
+*“A shinobi who never stops learning.”*
+
+</div>
 
 ```yaml
 name: Farhanu Qalbi
 education: D3 Informatics Engineering
 institution: Politeknik Negeri Cilacap
-github: farhanqalbii
-
 interests:
   - Software Development
   - Web Development
   - Mobile Development
   - Exploring New Technologies
-
-currently: Learning and Building Projects
 motto: "Keep Learning, Keep Building."
 ```
 
-## ⚡ Tech Stack
+## ⚡ TECH ARSENAL
 
 <div align="center">
 
@@ -42,42 +46,50 @@ motto: "Keep Learning, Keep Building."
 
 </div>
 
-## 📊 GitHub Statistics
+## 📊 GITHUB PERFORMANCE
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=farhanqalbii&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=farhanqalbii&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farhanqalbii&layout=compact&theme=midnight-purple&hide_border=true" alt="Top Languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farhanqalbii&layout=compact&theme=midnight-purple&hide_border=true" />
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=farhanqalbii&theme=midnight-purple&hide_border=true" alt="GitHub Streak" />
+<img width="65%" src="https://streak-stats.demolab.com?user=farhanqalbii&theme=midnight-purple&hide_border=true" />
 
 </div>
 
-## 🏆 GitHub Achievements
+## 🌌 CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=farhanqalbii&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub Trophies" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=farhanqalbii&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
-## 🐍 Contribution Graph
+## 🐍 THE CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/farhanqalbii/farhanqalbii/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
+<img src="https://raw.githubusercontent.com/farhanqalbii/farhanqalbii/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated Contribution Snake" />
 
 </div>
 
-## 🌐 Connect With Me
+## 🏆 ACHIEVEMENTS
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=farhanqalbii&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
+
+</div>
+
+## 🌐 CONNECT WITH ME
 
 <div align="center">
 
 <a href="https://github.com/farhanqalbii">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
@@ -86,10 +98,10 @@ motto: "Keep Learning, Keep Building."
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:5A189A,100:8B0000&height=120&section=footer" width="100%" alt="Purple Red Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,50:5A189A,100:240046&height=150&section=footer" width="100%" />
 
-**"The more you learn, the more you realize how much you don't know."**
+### 「 Keep Learning. Keep Growing. Keep Building. 」
 
-<sub>Made with passion by Farhanu Qalbi ❤️</sub>
+<sub>Made with ❤️ by Farhanu Qalbi</sub>
 
 </div>
