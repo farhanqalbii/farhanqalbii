@@ -104,6 +104,15 @@
 
 </div>
 
+
+## 👾 PACMAN ARCADE
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/farhanqalbii/farhanqalbii/pacman-output/pacman-contribution-graph-dark.svg" width="100%" alt="Pacman Animated Contribution Graph" />
+
+</div>
+
 ## 🏆 ACHIEVEMENTS
 
 <div align="center">
