@@ -123,17 +123,31 @@
 
 ## 🌐 CONNECT WITH ME
 
+
 <div align="center">
 
-<a href="https://github.com/farhanqalbii">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2500&pause=1000&color=BB86FC&center=true&vCenter=true&width=600&lines=LET'S+CONNECT+%F0%9F%94%A5;FOLLOW+MY+JOURNEY;LET'S+BUILD+SOMETHING+COOL" />
+
+<br/>
+
+<a href="https://instagram.com/farhanqalbii">
+  <img src="https://img.shields.io/badge/INSTAGRAM-FARHANQALBII-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
+
+<a href="https://github.com/farhanqalbii">
+  <img src="https://img.shields.io/badge/GITHUB-FARHANQALBII-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=farhanqalbii&style=for-the-badge&color=8B0000&label=SHINOBI+VISITORS" />
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:5A189A,100:8B0000&height=120&section=footer&animation=twinkling" width="100%" />
 
 </div>
 
----
-
-<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,50:5A189A,100:240046&height=150&section=footer" width="100%" />
 
