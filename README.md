@@ -39,11 +39,11 @@ An Informatics Engineering student who loves building digital experiences, explo
 
 <br/><br/>
 
-<a href="https://jkb.pnc.ac.id/">
+<a href="https://jkb.pnc.ac.id/d-iii-teknik-informatika/" target="_blank">
   <img src="https://img.shields.io/badge/🎓-D3%20Teknik%20Informatika-5A189A?style=for-the-badge" alt="D3 Teknik Informatika - JKB PNC" />
 </a>
 
-<a href="https://pnc.ac.id/">
+<a href="https://pnc.ac.id/" target="_blank">
   <img src="https://img.shields.io/badge/🏫-Politeknik%20Negeri%20Cilacap-8B0000?style=for-the-badge" alt="Politeknik Negeri Cilacap" />
 </a>
 
@@ -160,11 +160,11 @@ An Informatics Engineering student who loves building digital experiences, explo
 
 <br/><br/>
 
-<a href="https://instagram.com/farhanqalbii">
+<a href="https://instagram.com/farhanqalbii" target="_blank">
   <img src="https://img.shields.io/badge/INSTAGRAM-FARHANQALBII-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Farhanqalbii" />
 </a>
 
-<a href="https://github.com/farhanqalbii">
+<a href="https://github.com/farhanqalbii" target="_blank">
   <img src="https://img.shields.io/badge/GITHUB-FARHANQALBII-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Farhanqalbii" />
 </a>
 
