@@ -39,9 +39,13 @@ An Informatics Engineering student who loves building digital experiences, explo
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/🎓-D3%20Informatics%20Engineering-5A189A?style=for-the-badge" />
+<a href="https://jkb.pnc.ac.id/">
+  <img src="https://img.shields.io/badge/🎓-D3%20Teknik%20Informatika-5A189A?style=for-the-badge" alt="D3 Teknik Informatika - JKB PNC" />
+</a>
 
-<img src="https://img.shields.io/badge/🏫-Politeknik%20Negeri%20Cilacap-8B0000?style=for-the-badge" />
+<a href="https://pnc.ac.id/">
+  <img src="https://img.shields.io/badge/🏫-Politeknik%20Negeri%20Cilacap-8B0000?style=for-the-badge" alt="Politeknik Negeri Cilacap" />
+</a>
 
 <br/><br/>
 
@@ -157,11 +161,11 @@ An Informatics Engineering student who loves building digital experiences, explo
 <br/><br/>
 
 <a href="https://instagram.com/farhanqalbii">
-  <img src="https://img.shields.io/badge/INSTAGRAM-FARHANQALBII-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  <img src="https://img.shields.io/badge/INSTAGRAM-FARHANQALBII-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Farhanqalbii" />
 </a>
 
 <a href="https://github.com/farhanqalbii">
-  <img src="https://img.shields.io/badge/GITHUB-FARHANQALBII-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GITHUB-FARHANQALBII-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Farhanqalbii" />
 </a>
 
 <br/><br/>
