@@ -1,99 +1,91 @@
+&#x20;\<div align="center">
 
-<div align="center">
+\<img src="./itachi-github-banner.gif" width="100%" alt="Itachi Dark Red Purple Banner" />
 
-<img src="./itachi-github-banner.png" width="100%" alt="Itachi Uchiha Crimson Eclipse Banner" />
+\<br/>
 
-# 𝙁𝘼𝙍𝙃𝘼𝙉𝙐 𝙌𝘼𝙇𝘽𝙄
+\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=BB86FC&center=true&vCenter=true&width=600&lines=Hello%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=2500\&pause=900\&color=BB86FC\&center=true\&vCenter=true\&width=600\&lines=Hello%2C+I)'m+Farhanu+Qalbi+%F0%9F%91%8B;Informatics+Engineering+Student;Building+Ideas+Into+Reality;Always+Learning+Something+New" alt="Typing SVG" /> \</a>
 
-### Informatics Engineering Student | Aspiring Web Developer
+\<br/>
 
-*Turning ideas into digital experiences.*
+\<a href="[https://github.com/farhanqalbii](https://github.com/farhanqalbii)">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=farhanqalbii&label=PROFILE+VIEWS&color=8B0000&style=for-the-badge](https://komarev.com/ghpvc/?username=farhanqalbii\&label=PROFILE+VIEWS\&color=8B0000\&style=for-the-badge)" />
+\</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-farhanqalbii-181717?style=for-the-badge&logo=github)](https://github.com/farhanqalbii)
-[![Profile Views](https://komarev.com/ghpvc/?username=farhanqalbii&style=for-the-badge&color=8b1e3f&label=PROFILE+VIEWS)](https://github.com/farhanqalbii)
-
-</div>
+\</div>
 
 ---
 
 ## 🩸 About Me
 
-```text
-Name       : Farhanu Qalbi
-Education  : D3 Teknik Informatika
-Campus     : Politeknik Negeri Cilacap
-Interest   : Web Development & Software Engineering
-Mindset    : Learn, Build, Improve.
+```yaml
+name: Farhanu Qalbi
+education: D3 Informatics Engineering
+institution: Politeknik Negeri Cilacap
+username: farhanqalbii
+interests:
+  - Software Development
+  - Web Development
+  - Exploring New Technologies
+motto: "Keep Learning, Keep Building."
 ```
 
-- 🎓 Mahasiswa D3 Teknik Informatika di Politeknik Negeri Cilacap.
-- 💻 Tertarik mengembangkan aplikasi web dan sistem informasi.
-- 🌱 Terus belajar melalui tugas kuliah dan proyek pengembangan perangkat lunak.
-- 🛠️ Pernah menggunakan Laravel, PHP, MySQL, Flutter, dan Dart dalam pengerjaan proyek.
-- 🎯 Berusaha meningkatkan kemampuan coding, problem solving, dan kualitas proyek.
+## ⚡ Tech Stack
 
-> *"Great things take time. Keep learning, keep building."*
+\<div align="center">
 
----
+\<img src="[https://skillicons.dev/icons?i=php,laravel,mysql,dart,flutter,cs,dotnet,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=php,laravel,mysql,dart,flutter,cs,dotnet,git,github,vscode\&theme=dark)" />
 
-## ⚔️ Tech Stack
+\</div>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,mysql,flutter,dart,git,github,vscode&theme=dark" alt="Technology Stack" />
-</p>
+## 📊 GitHub Statistics
 
----
+\<div align="center">
 
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=farhanqalbii&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=farhanqalbii\&show_icons=true\&theme=midnight-purple\&hide_border=true\&count_private=true\&include_all_commits=true)" />
 
-</div>
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=farhanqalbii&layout=compact&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=farhanqalbii\&layout=compact\&theme=midnight-purple\&hide_border=true)" />
 
+\<br/>
 
----
+\<img width="70%" src="[https://streak-stats.demolab.com?user=farhanqalbii&theme=midnight-purple&hide_border=true](https://streak-stats.demolab.com?user=farhanqalbii\&theme=midnight-purple\&hide_border=true)" />
 
-## 🧪 Featured Project
+\</div>
 
-### 🔬 Sistem Laboratorium Lingkungan Terpadu
+## 🏆 GitHub Achievements
 
-[![Repository](https://img.shields.io/badge/Repository-View_Project-8b1e3f?style=flat-square&logo=github)](https://github.com/farhanqalbii/pengembangan-sistem-laboratorium-lingkungan-terpadu)
+\<div align="center">
 
-Proyek pengembangan sistem informasi laboratorium lingkungan berbasis web.
+\<img src="[https://github-profile-trophy.vercel.app/?username=farhanqalbii&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=farhanqalbii\&theme=discord\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)" width="100%" />
 
-- **Fokus:** Pengembangan sistem informasi laboratorium.
-- **Teknologi:** Laravel dan MySQL, jika sesuai dengan implementasi aktual.
-- **Tujuan:** Mengembangkan aplikasi untuk mendukung pengelolaan informasi laboratorium.
+\</div>
 
-<div align="center">
+## 🐍 Contribution Graph
 
-[![Explore Repositories](https://img.shields.io/badge/Explore_My_Repositories-8b1e3f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/farhanqalbii?tab=repositories)
+\<div align="center">
 
-</div>
+\<img src="[https://raw.githubusercontent.com/farhanqalbii/farhanqalbii/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/farhanqalbii/farhanqalbii/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Contribution Snake" />
 
----
+\</div>
 
-## 🎯 Currently Improving
+## 🌐 Connect With Me
 
-- [ ] Memperdalam Laravel dan PHP.
-- [ ] Meningkatkan kemampuan merancang database dengan MySQL.
-- [ ] Mengembangkan proyek web yang lebih terstruktur.
-- [ ] Memperbaiki kemampuan problem solving dan clean code.
-- [ ] Membangun portofolio proyek yang lebih lengkap.
+\<div align="center">
+
+\<a href="[https://github.com/farhanqalbii](https://github.com/farhanqalbii)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\</div>
 
 ---
 
-## 🐍 Contribution Activity
+\<div align="center">
 
-<div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:5A189A,100:8B0000&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:240046,50:5A189A,100:8B0000\&height=120\&section=footer)" width="100%" />
 
-<img src="https://img.shields.io/badge/Consistency-Over_Intensity-8b1e3f?style=for-the-badge" alt="Consistency over intensity" />
+**"The more you learn, the more you realize how much you don't know."**
 
-</div>
+\<sub>Made with passion by Farhanu Qalbi ❤️\</sub>
 
----
-
-<div align="center">
-
-### 月読 · Keep Moving Forward
-
-*Quiet progress. Consistent effort. Better results.*
-
-</div>
+\</div>
