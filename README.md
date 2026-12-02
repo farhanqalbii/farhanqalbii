@@ -20,23 +20,51 @@
 
 <div align="center">
 
+
+<div align="center">
+
 ## 🩸 WHO AM I?
 
-*“A shinobi who never stops learning.”*
+### 「 Farhanu Qalbi 」
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=800&color=BB86FC&center=true&vCenter=true&width=500&lines=Informatics+Engineering+Student;Full+Stack+Web+Developer;Learning+%26+Building+Every+Day" />
+
+<p>
+  <em>A shinobi who never stops learning.</em>
+</p>
+
+<p>
+  An Informatics Engineering student who loves
+  building digital experiences and exploring new technologies.
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/🎓-D3%20Informatics%20Engineering-5A189A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/🏫-Politeknik%20Negeri%20Cilacap-8B0000?style=for-the-badge" />
+</p>
+
+<table>
+  <tr>
+    <td align="center">💻</td>
+    <td><b>Focus</b></td>
+    <td>Software & Web Development</td>
+  </tr>
+  <tr>
+    <td align="center">📱</td>
+    <td><b>Explore</b></td>
+    <td>Mobile Development</td>
+  </tr>
+  <tr>
+    <td align="center">⚡</td>
+    <td><b>Passion</b></td>
+    <td>Exploring New Technologies</td>
+  </tr>
+</table>
+
+### 「 Keep Learning. Keep Building. 」
 
 </div>
 
-```yaml
-name: Farhanu Qalbi
-education: D3 Informatics Engineering
-institution: Politeknik Negeri Cilacap
-interests:
-  - Software Development
-  - Web Development
-  - Mobile Development
-  - Exploring New Technologies
-motto: "Keep Learning, Keep Building."
-```
 
 ## ⚡ TECH ARSENAL
 
