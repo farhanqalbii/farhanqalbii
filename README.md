@@ -1,18 +1,21 @@
- <div align="center">
+
+<div align="center">
 
 <img src="./itachi-github.gif" width="100%" alt="Itachi Animated Banner" />
 
 <br/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2000&pause=700&color=BB86FC&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Farhanu+Qalbi+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!;Informatics+Engineering+Student;Turning+Ideas+Into+Reality;Code.+Learn.+Repeat.+%E2%9D%A4%EF%B8%8F" alt="Typing Animation" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&duration=2500&pause=800&color=BB86FC&center=true&vCenter=true&width=800&lines=HELLO%2C+I'M+FARHANU+QALBI;INFORMATICS+ENGINEERING+STUDENT;FULL+STACK+WEB+DEVELOPER;TURNING+IDEAS+INTO+REALITY;CODE.+LEARN.+REPEAT.+%E2%9D%A4%EF%B8%8F" alt="Typing Animation" />
 
-<br/>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=farhanqalbii&label=PROFILE+VIEWS&color=8B0000&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=farhanqalbii&label=SHINOBI+VISITORS&color=8B0000&style=for-the-badge" />
 
-<img src="https://img.shields.io/github/followers/farhanqalbii?label=Followers&style=for-the-badge&color=5A189A&logo=github" />
+<img src="https://img.shields.io/github/followers/farhanqalbii?label=FOLLOWERS&style=for-the-badge&color=5A189A&logo=github" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-5A189A?style=for-the-badge&logo=github" />
 
 </div>
 
@@ -20,51 +23,58 @@
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=3000&pause=1000&color=8B0000&center=true&vCenter=true&width=600&lines=%E3%80%8C+WHO+AM+I%3F+%E3%80%8D;THE+SHINOBI+BEHIND+THE+CODE" />
 
-<div align="center">
+<br/>
 
-## 🩸 WHO AM I?
+<img src="https://capsule-render.vercel.app/api?type=blur&height=100&color=0:240046,50:5A189A,100:8B0000&text=FARHANU%20QALBI&fontColor=ffffff&fontSize=35&fontAlignY=55&animation=twinkling" width="100%" />
 
-### 「 Farhanu Qalbi 」
+### 「 A shinobi who never stops learning. 」
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=800&color=BB86FC&center=true&vCenter=true&width=500&lines=Informatics+Engineering+Student;Full+Stack+Web+Developer;Learning+%26+Building+Every+Day" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=800&color=BB86FC&center=true&vCenter=true&width=600&lines=Informatics+Engineering+Student;Full+Stack+Web+Developer;Learning+%26+Building+Every+Day;Turning+Ideas+Into+Reality" />
 
-<p>
-  <em>A shinobi who never stops learning.</em>
-</p>
+<br/>
 
-<p>
-  An Informatics Engineering student who loves
-  building digital experiences and exploring new technologies.
-</p>
+An Informatics Engineering student who loves building digital experiences, exploring new technologies, and turning ideas into reality.
 
-<p>
-  <img src="https://img.shields.io/badge/🎓-D3%20Informatics%20Engineering-5A189A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/🏫-Politeknik%20Negeri%20Cilacap-8B0000?style=for-the-badge" />
-</p>
+<br/><br/>
+
+<img src="https://img.shields.io/badge/🎓-D3%20Informatics%20Engineering-5A189A?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/🏫-Politeknik%20Negeri%20Cilacap-8B0000?style=for-the-badge" />
+
+<br/><br/>
 
 <table>
   <tr>
     <td align="center">💻</td>
-    <td><b>Focus</b></td>
+    <td><b>FOCUS</b></td>
     <td>Software & Web Development</td>
   </tr>
   <tr>
     <td align="center">📱</td>
-    <td><b>Explore</b></td>
+    <td><b>EXPLORE</b></td>
     <td>Mobile Development</td>
   </tr>
   <tr>
     <td align="center">⚡</td>
-    <td><b>Passion</b></td>
+    <td><b>PASSION</b></td>
     <td>Exploring New Technologies</td>
+  </tr>
+  <tr>
+    <td align="center">🔥</td>
+    <td><b>MINDSET</b></td>
+    <td>Never Stop Improving</td>
   </tr>
 </table>
 
-### 「 Keep Learning. Keep Building. 」
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=16&duration=2500&pause=1000&color=BB86FC&center=true&vCenter=true&width=600&lines=KEEP+LEARNING.;KEEP+GROWING.;KEEP+BUILDING." />
 
 </div>
 
+---
 
 ## ⚡ TECH ARSENAL
 
@@ -72,21 +82,31 @@
 
 <img src="https://skillicons.dev/icons?i=php,laravel,mysql,dart,flutter,cs,dotnet,git,github,vscode&theme=dark" />
 
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=2500&pause=1000&color=8B0000&center=true&vCenter=true&width=600&lines=BUILDING+THE+FUTURE+ONE+LINE+AT+A+TIME;FROM+IDEAS+TO+APPLICATIONS;LEARN.+CODE.+CREATE." />
+
 </div>
+
+---
 
 ## 📊 GITHUB PERFORMANCE
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=farhanqalbii&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farhanqalbii&layout=compact&theme=midnight-purple&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=farhanqalbii&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" width="100%" />
 
 <br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=farhanqalbii&theme=midnight-purple&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=farhanqalbii&layout=compact&theme=midnight-purple&hide_border=true" width="100%" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=farhanqalbii&theme=midnight-purple&hide_border=true" width="100%" />
 
 </div>
+
+---
 
 ## 🌌 CONTRIBUTION ACTIVITY
 
@@ -96,6 +116,8 @@
 
 </div>
 
+---
+
 ## 🐍 THE CONTRIBUTION SNAKE
 
 <div align="center">
@@ -104,6 +126,7 @@
 
 </div>
 
+---
 
 ## 👾 PACMAN ARCADE
 
@@ -113,6 +136,8 @@
 
 </div>
 
+---
+
 ## 🏆 ACHIEVEMENTS
 
 <div align="center">
@@ -121,14 +146,15 @@
 
 </div>
 
-## 🌐 CONNECT WITH ME
+---
 
+## 🌐 CONNECT WITH ME
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2500&pause=1000&color=BB86FC&center=true&vCenter=true&width=600&lines=LET'S+CONNECT+%F0%9F%94%A5;FOLLOW+MY+JOURNEY;LET'S+BUILD+SOMETHING+COOL" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=20&duration=2500&pause=1000&color=BB86FC&center=true&vCenter=true&width=700&lines=LET'S+CONNECT+%F0%9F%94%A5;FOLLOW+MY+JOURNEY;LET'S+BUILD+SOMETHING+COOL;THE+NEXT+CHAPTER+STARTS+HERE" />
 
-<br/>
+<br/><br/>
 
 <a href="https://instagram.com/farhanqalbii">
   <img src="https://img.shields.io/badge/INSTAGRAM-FARHANQALBII-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
@@ -140,16 +166,23 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=farhanqalbii&style=for-the-badge&color=8B0000&label=SHINOBI+VISITORS" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:240046,50:5A189A,100:8B0000&height=3&section=header" width="100%" />
 
-<br/><br/>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:5A189A,100:8B0000&height=120&section=footer&animation=twinkling" width="100%" />
+### 「 The journey is far from over. 」
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=2500&pause=1000&color=BB86FC&center=true&vCenter=true&width=600&lines=THANKS+FOR+VISITING;SEE+YOU+IN+THE+NEXT+COMMIT;UNTIL+THEN%2C+KEEP+BUILDING." />
 
 </div>
 
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,50:5A189A,100:240046&height=150&section=footer" width="100%" />
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,30:5A189A,70:240046,100:000000&height=220&section=footer&text=FARHANU%20QALBI&fontSize=38&fontColor=ffffff&fontAlignY=65&animation=twinkling&desc=THE%20SHINOBI%20WHO%20NEVER%20STOPS%20LEARNING&descSize=13&descAlignY=85" width="100%" />
+
+<br/>
 
 ### 「 Keep Learning. Keep Growing. Keep Building. 」
 
